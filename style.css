@@ -4,15 +4,18 @@
     padding: 15px;
     margin: 10px;
     text-align: right;
-    height: calc(100vh - 70px);
+    height: calc(100vh - 350px);
     display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 15px;
+    /* justify-content: space-between; */
+    align-items: right;
+    flex-direction: column;
+    line-height: 150%;
+
 }
 
+
 .side-bar {
-    background-color: #525c6b;
+    background-color: #8e99a8;
     height: 100%;
     width: 17%;
     overflow-y: hidden;
@@ -20,15 +23,28 @@
 }
 
 body {
-    background-color: #243144;
+    /* background-color: #243144; */
+    background: linear-gradient(to bottom, #243144 73.5%, white 40%);
+    background-attachment: fixed;
+    overflow-x: hidden;
+    white-space: normal;
+    gap: 10px;
 }
 
 h1 {
     font-size: 100px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    gap: 10px;
+    line-height: 130%;
 }
 
 h2 {
-    font-size: 35px
+    font-size: 35px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    line-height: 130%;
+
 }
 
 .custom-shape-divider-bottom-1781624013 {
@@ -60,28 +76,31 @@ a {
 /* The sidebar menu */
 .sidenav {
   height: 100%; /* Full-height: remove this if you want "auto" height */
-  width: 160px; /* Set the width of the sidebar */
+  width: 18%; /* Set the width of the sidebar */
   position: fixed; /* Fixed Sidebar (stay in place on scroll) */
   z-index: 1; /* Stay on top */
   top: 0; /* Stay at the top */
   left: 0;
-  background-color: #111; /* Black */
+  background-color: #525c6b; /* Black */
   overflow-x: hidden; /* Disable horizontal scroll */
   padding-top: 20px;
 }
 
 /* The navigation menu links */
 .sidenav a {
-  padding: 6px 8px 6px 16px;
+  padding: 10px 16px 8px 16px;
   text-decoration: none;
-  font-size: 25px;
-  color: #818181;
+  font-size: 30px;
+  color: #243144;
   display: block;
+  height: 60px;
+  text-align: center;
 }
 
 /* When you mouse over the navigation links, change their color */
 .sidenav a:hover {
   color: #f1f1f1;
+  background-color: #243144;
 }
 
 /* Style page content */
