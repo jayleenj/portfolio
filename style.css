@@ -1,16 +1,23 @@
-.header {
+/* .header {
     background-color: #243144;
     color: white;
     padding: 15px;
     margin: 10px;
     text-align: right;
     height: calc(100vh - 350px);
-    display: flex;
-    /* justify-content: space-between; */
+    display: flex; 
+    justify-content: space-between;
     align-items: right;
     flex-direction: column;
     line-height: 150%;
 
+} */
+
+.header {
+    text-align: right;
+    color: white;
+    flex-direction: column;
+    line-height: 115%;
 }
 
 
@@ -20,7 +27,7 @@
     width: 17%;
     overflow-y: hidden;
     align-items: left;
-}
+} */
 
 body {
     /* background-color: #243144; */
@@ -37,6 +44,8 @@ h1 {
     margin-bottom: 0px;
     gap: 10px;
     line-height: 130%;
+    padding: 15px;
+    /* margin: 10px; */
 }
 
 h2 {
@@ -44,73 +53,62 @@ h2 {
     margin-top: 0px;
     margin-bottom: 0px;
     line-height: 130%;
+    padding: 15px;
+    /* margin: 10px; */
 
 }
 
-.custom-shape-divider-bottom-1781624013 {
-    position: absolute;
-    bottom: 20;
-    left: 0;
-    width: 100%;
-    overflow: hidden;
-    line-height: 0;
-    transform: rotate(180deg);
-}
-
-.custom-shape-divider-bottom-1781624013 svg {
-    position: relative;
-    display: block;
-    width: calc(116% + 1.3px);
-    height: 111px;
-}
-
-.custom-shape-divider-bottom-1781624013 .shape-fill {
-    fill: #FFFFFF;
-}
-
-a {
-    background-color: #525c6b;
-    height: calc(100vh - 70px) + 11px;
-}
-
-/* The sidebar menu */
 .sidenav {
-  height: 100%; /* Full-height: remove this if you want "auto" height */
-  width: 18%; /* Set the width of the sidebar */
-  position: fixed; /* Fixed Sidebar (stay in place on scroll) */
-  z-index: 1; /* Stay on top */
-  top: 0; /* Stay at the top */
+  height: 100%;
+  width: 18%;
+  position: fixed; 
+  z-index: 1;
+  top: 0;
   left: 0;
-  background-color: #525c6b; /* Black */
-  overflow-x: hidden; /* Disable horizontal scroll */
+  background-color: #ffc300;
+  overflow-x: hidden;
   padding-top: 20px;
 }
 
-/* The navigation menu links */
 .sidenav a {
   padding: 10px 16px 8px 16px;
   text-decoration: none;
   font-size: 30px;
-  color: #243144;
+  color: white;
   display: block;
   height: 60px;
   text-align: center;
 }
 
-/* When you mouse over the navigation links, change their color */
 .sidenav a:hover {
-  color: #f1f1f1;
-  background-color: #243144;
+  color: white;
+  background-color: #ffd60a;
 }
 
-/* Style page content */
-.main {
-  margin-left: 160px; /* Same as the width of the sidebar */
-  padding: 0px 10px;
+body {
+  margin: 0;
+  padding: 0;
+  /* background-color: #ffd60a; */
 }
 
-/* On smaller screens, where height is less than 450px, change the style of the sidebar (less padding and a smaller font size) */
-@media screen and (max-height: 450px) {
-  .sidenav {padding-top: 15px;}
-  .sidenav a {font-size: 18px;}
+section {
+  position: relative;
+  width: 100%;
+  min-height: 600px;
+}
+
+.wave-background {
+  background: linear-gradient(360deg, #001d3d, #003566);
+}
+
+.wave-background::before{
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 225px;
+  background: url(wave.png);
+  background-size: cover;
+  background-repeat: no-repeat;
 }
