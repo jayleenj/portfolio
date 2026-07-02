@@ -1,21 +1,80 @@
+<!DOCTYPE html>
 <html lang="en">
-    <head>
-        <title>Jayleen's Portfolio</title>
-    </head>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Jayleen</title>
+    <link rel="icon" type="image/x-icon" href="favicon (1).ico">
     <link rel="stylesheet" href="contact-me.css">
     <script defer src="script.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script type="text/javascript">
+        emailjs.init('Uehwh_aCcaSFQKq0W');
+        document.addEventListener('DOMContentLoaded', function() {
+            var statusEl = document.getElementById('contact-status');
+            var SERVICE_ID = 'service_5duf9hl';
+            var TEMPLATE_ID = 'contact_form';
+            // Replace SERVICE_ID and TEMPLATE_ID with the values from your EmailJS dashboard.
+            document.getElementById('contact-form').addEventListener('submit', function(event) {
+                event.preventDefault();
+                statusEl.textContent = 'Sending message...';
+                emailjs.sendForm(SERVICE_ID, TEMPLATE_ID, this)
+                    .then(function() {
+                        console.log('SUCCESS!');
+                        statusEl.textContent = 'Message sent successfully!';
+                        document.getElementById('contact-form').reset();
+                    }, function(error) {
+                        console.error('FAILED...', error);
+                        statusEl.textContent = 'Failed to send message: ' + (error.text || error.message || JSON.stringify(error));
+                    });
+            });
+        });
+    </script>
+</head>
 <body>
     <div class="sidenav">
+        <p style="font-size: 35px; font-weight: 600; color: #4c769e; text-align: center; padding: 1px; margin: 8px;">Jayleen Juarez</p>
+        <div class="line-separator"></div>
         <a href="index.html">Home</a>
         <a href="about-me.html">About Me</a>
         <a href="resume.html">Resume</a>
         <a href="projects.html">Projects</a>
         <a href="contact-me.html">Contact</a>
+        <div class="section-container">
+            <div class="section">
+                <img src="Pictures/github-logo-white.png">
+            </div>
+            <div class="section">
+                <img src="Pictures/linkedin-logo-white.png">
+            </div>
+        </div>
     </div>
-    <div class="main" style="margin-left:25%">
-    <h1>Contact Me</h1>
-    <h3>Placeholder</h3>
-    <p>Placeholder</p>
+
+    <div class="main" style="margin-left: 18%">
+        <h1>Contact Me</h1>
+    </div>
+
+    <section class="wave-background"></section>
+
+    <div class="main_body" style="margin-left: 18%">
+        <form id="contact-form">
+            <input type="hidden" name="time" value="Mar 10 2025 08:46">
+
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="title">Subject</label>
+            <input type="text" id="title" name="title" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required></textarea>
+
+            <input type="submit" value="Send">
+            <div id="contact-status" style="margin-top: 14px; color: #001d3d; font-weight: 600;"></div>
+        </form>
     </div>
 </body>
 </html>
