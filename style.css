@@ -132,6 +132,7 @@ section {
   grid-template-columns: 1fr 1fr;
   align-items: center;
   margin-top: 20px;
+  align-items: center;
 }
 
 .section {
